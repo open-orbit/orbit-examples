@@ -1,0 +1,9 @@
+{
+  "query": "hoist",
+  "firstSearchMatch": "urn:example:record:crane",
+  "currentStatus": "blocked",
+  "evidenceCodes": ["active-constraint", "resource-shortfall", "workspace-overlap"],
+  "candidateStatuses": ["blocked", "within-tested-constraints", "unresolved"],
+  "proposedWindow": {"start": "2026-01-19T11:00:00Z", "end": "2026-01-19T13:00:00Z"},
+  "requiresHumanApproval": true
+}

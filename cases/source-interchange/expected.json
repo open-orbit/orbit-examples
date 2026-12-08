@@ -1,0 +1,11 @@
+{
+  "nativeElementId": "0000000000000000000002",
+  "sourceCrs": "EPSG:32618",
+  "eastNorthMetres": [499996, 4500003],
+  "controlToleranceMetres": 0.001,
+  "p6ProjectId": "1",
+  "p6ActivityNativeIds": ["10", "20"],
+  "p6NativeLagHours": "1.0",
+  "confirmedWorkingLagMinutes": 60,
+  "viewerGeometryTypes": ["Point", "Polygon"]
+}

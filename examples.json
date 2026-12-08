@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "status": "reference",
+  "specificationSource": "https://github.com/open-orbit/orbit/tree/dce4ec5c5df409b11f987a24daaa9f5f34fa69cb",
+  "cases": [
+    {
+      "id": "staging",
+      "specificationVersion": "0.1.0",
+      "entry": "cases/staging/exchange.json",
+      "dataStatus": "synthetic",
+      "files": {
+        "cases/staging/exchange.json": "3f89930ebafb18c9f82df26b077bd72824579bd1a4f698333d6ec052dd9a4570"
+      }
+    },
+    {
+      "id": "source-interchange",
+      "specificationVersion": "0.2.0-draft.1",
+      "entry": "cases/source-interchange/staging-site.json",
+      "dataStatus": "synthetic",
+      "files": {
+        "cases/source-interchange/control.geojson": "b6626b710ee7069c3543f29ba3443cb6cc181a9a1402bab188b0debf4ea4940e",
+        "cases/source-interchange/expected.json": "f0a3b5aceac2af74780e14087a7c66ff70a7b5a9c13e2ada0fedde25bb02cf71",
+        "cases/source-interchange/site.ifc": "71af96fadfd93f5c0f3465c98797aa7238aa4eb50559f6291024d0ecaccf2976",
+        "cases/source-interchange/staging-site.json": "80184a80f0d840f7c9d76e193e1f6c507cbc48e110563365827af72206dcc01f",
+        "cases/source-interchange/staging.xer": "45c18b3f6453eac9bb391b677908f8ffe9ef69e3b861d43c4fa393c3d56cc1bc",
+        "cases/source-interchange/viewer.geojson": "7b70654819daca0ab550cd5617da41c8cbc76e6978f170c75e42dbb1fc4608f3"
+      }
+    },
+    {
+      "id": "planning",
+      "specificationVersion": "0.2.0-draft.1",
+      "entry": "cases/planning/snapshot.json",
+      "dataStatus": "synthetic",
+      "files": {
+        "cases/planning/candidates.json": "fe5fd26ce1d80b299c23d093cffe97a8ce771a41d7407d5eb398407e0bf58577",
+        "cases/planning/expected.json": "adfd5c7d2140da8a030bc6723cbc45bc574f56ce5a97abf931abee9b3180b8b1",
+        "cases/planning/snapshot.json": "28642a58292403dedb5b87c30efb3ff3df6b85888b228a5cbe4d09d9dd34bb24"
+      }
+    }
+  ],
+  "repository": "https://github.com/open-orbit/orbit-examples",
+  "supportedSpecificationVersions": [
+    "0.1.0",
+    "0.2.0-draft.1"
+  ],
+  "resources": [
+    "cases",
+    "tools/check.py"
+  ],
+  "entryPoints": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "readingList": "llms.txt"
+  },
+  "validationCommand": "python tools/check.py"
+}
